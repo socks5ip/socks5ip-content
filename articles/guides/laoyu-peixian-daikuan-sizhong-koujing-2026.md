@@ -90,6 +90,7 @@ A 区说明写「电信专线，适用电信用户；禁止视频大流量占用
 |---|---|
 | 🧰 **客户端教程与下载** | [老鱼免费版安装与配置](https://socks5ip.com.cn/dailigongju/laoyujiasuqimianfeib/) ｜ [老鱼专业版批量导入](https://socks5ip.com.cn/dailigongju/laoyujiasuqizhuanyeb/) ｜ [代理工具中心](https://socks5ip.com.cn/dailigongjuzhongxin/) |
 | 💰 **价格中心**（全平台月卡比价） | [全平台价格中心](https://socks5ip.com.cn/jiagezhongxin/) ｜ [优众IP 价格](https://socks5ip.com.cn/guoneiip/youzhongsocks5dailii/) ｜ [糖果IP 价格表](https://socks5ip.com.cn/guoneiip/tangguoipjiagebiao/) |
+| 🚀 **聚合注册入口** | [一站式注册中心](https://linkdd.cn/socks5ip) ｜ [购买下载中心](https://socks5ip.com.cn/goumaixiazaizhongxin/) |
 | 🛠️ **自测工具** | [IP 综合检测中心](https://socks5ip.com.cn/ip-check-center/) ｜ [代理线路检测](https://socks5ip.com.cn/proxy-check/) ｜ [带宽速度实测](https://socks5ip.com.cn/speedtest/) |
 | 📖 **相关教程** | [老鱼只认 SK5 线路：L2TP 买回来没入口](https://socks5ip.com.cn/dailigongju/laoyujiasuqi-sk5-l2tp-xianlu/) ｜ [电脑工具专题](https://socks5ip.com.cn/pc-proxy/) |
 
