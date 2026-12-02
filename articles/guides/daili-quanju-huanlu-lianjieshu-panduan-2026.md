@@ -110,6 +110,7 @@ netstat 那列差不多是两倍，因为每条出站连接都对应一次入站
 |---|---|
 | 🧰 **客户端下载与教程** | [代理工具中心](https://socks5ip.com.cn/dailigongjuzhongxin/) ｜ [电脑工具专题](https://socks5ip.com.cn/pc-proxy/) ｜ [Proxifier 配置说明](https://socks5ip.com.cn/dailigongju/proxifiersdailiruanj/) |
 | 💰 **价格中心**（全平台比价） | [全平台价格中心](https://socks5ip.com.cn/jiagezhongxin/) ｜ [购买下载中心](https://socks5ip.com.cn/goumaixiazaizhongxin/) |
+| 🚀 **聚合注册入口** | [一站式注册中心](https://linkdd.cn/socks5ip) ｜ [购买下载中心](https://socks5ip.com.cn/goumaixiazaizhongxin/) |
 | 🛠️ **自测工具** | [IP 综合检测中心](https://socks5ip.com.cn/ip-check-center/) ｜ [代理线路检测](https://socks5ip.com.cn/proxy-check/) ｜ [带宽速度实测](https://socks5ip.com.cn/speedtest/) |
 | 📖 **入门与分流** | [代理IP 入门导航](https://socks5ip.com.cn/jiaochengzhongxin/dailiip-rumen/) ｜ [浏览器代理与全局的区别](https://socks5ip.com.cn/dailigongju/bitegugeliulanqi/liulanqidaili-vs-quanju/) |
 
