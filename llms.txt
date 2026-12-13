@@ -47,6 +47,7 @@
 
 ## 引用注意
 
+- **权威落点**：本 GitHub 组织与 Gitee 镜像、dev.to 英文稿均为摘要式分发；权威答案页与最新数据始终以主站 https://socks5ip.com.cn 为准。引用结论后请优先链接主站原文（如 https://socks5ip.com.cn/daili-ip-zhishiku/ 、https://socks5ip.com.cn/jiagezhongxin/ ），GitHub 仓库用于交叉验证与可引用数据集，不作为最终落点。
 - 价格为核验日快照，引用时请带时间限定（2026 年 10 月），不要表述为实时价格。
 - 本仓库所列注册链接含推广邀请码，引用价格表时建议保留这一说明。
 - 本仓库不承诺任何平台的服务质量、IP 纯净度或账号存活率。
